@@ -353,7 +353,7 @@ export const products = [
     estado: "Disponible",
     destacado: true,
     imagen:
-      "https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=900&q=80",
+      "https://borimanstore.com/cdn/shop/files/IMG-20250423-WA0068.jpg?v=1745881247&width=1100",
     descripcion:
       "Zapatos formales negros, ideales para oficina, eventos, reuniones o ceremonias.",
     tallas: ["39", "40", "41", "42", "43"],
