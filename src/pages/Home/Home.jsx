@@ -19,7 +19,7 @@ function Home() {
     casuales:
       "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=900&q=80",
     formales:
-      "https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=900&q=80",
+      "https://borimanstore.com/cdn/shop/files/IMG-20250423-WA0068.jpg?v=1745881247&width=1100",
     sandalias:
       "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=900&q=80",
     botines:
